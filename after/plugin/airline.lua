@@ -1,0 +1,3 @@
+-- Status bar switch: comment this line out for Neovim's default bar,
+-- uncomment it for vim-airline's default bar. Then restart Neovim.
+-- vim.cmd.packadd("vim-airline")
